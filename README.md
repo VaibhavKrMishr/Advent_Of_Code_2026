@@ -36,7 +36,6 @@ This repository contains my solutions, problem-solving approaches, and code writ
 | [Day 23](./Day-23/) | [Solution](./Day-23/Part_1.py) | [Solution](./Day-23/Part_2.py) |
 | [Day 24](./Day-24/) | [Solution](./Day-24/Part_1.py) | [Solution](./Day-24/Part_2.py) |
 | [Day 25](./Day-25/) | [Solution](./Day-25/Part_1.py) | [Solution](./Day-25/Part_2.py) |
-**Legend:** ✅ Solved | ⬜ Pending
 
 ## 🛠️ Tech Stack
 
