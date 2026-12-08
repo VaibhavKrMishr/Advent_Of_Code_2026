@@ -6,8 +6,6 @@ This repository contains my solutions, problem-solving approaches, and code writ
 
 ## 📅 Progress Tracker
 
-## 📅 Progress Tracker
-## 📅 Progress Tracker
 
 | Day | Part 1 | Part 2 |
 |:---:|:---:|:---:|
@@ -23,25 +21,13 @@ This repository contains my solutions, problem-solving approaches, and code writ
 | [Day 10](./Day-10/) | [Solution](./Day-10/Part_1.py) | [Solution](./Day-10/Part_2.py) |
 | [Day 11](./Day-11/) | [Solution](./Day-11/Part_1.py) | [Solution](./Day-11/Part_2.py) |
 | [Day 12](./Day-12/) | [Solution](./Day-12/Part_1.py) | [Solution](./Day-12/Part_2.py) |
-| [Day 13](./Day-13/) | [Solution](./Day-13/Part_1.py) | [Solution](./Day-13/Part_2.py) |
-| [Day 14](./Day-14/) | [Solution](./Day-14/Part_1.py) | [Solution](./Day-14/Part_2.py) |
-| [Day 15](./Day-15/) | [Solution](./Day-15/Part_1.py) | [Solution](./Day-15/Part_2.py) |
-| [Day 16](./Day-16/) | [Solution](./Day-16/Part_1.py) | [Solution](./Day-16/Part_2.py) |
-| [Day 17](./Day-17/) | [Solution](./Day-17/Part_1.py) | [Solution](./Day-17/Part_2.py) |
-| [Day 18](./Day-18/) | [Solution](./Day-18/Part_1.py) | [Solution](./Day-18/Part_2.py) |
-| [Day 19](./Day-19/) | [Solution](./Day-19/Part_1.py) | [Solution](./Day-19/Part_2.py) |
-| [Day 20](./Day-20/) | [Solution](./Day-20/Part_1.py) | [Solution](./Day-20/Part_2.py) |
-| [Day 21](./Day-21/) | [Solution](./Day-21/Part_1.py) | [Solution](./Day-21/Part_2.py) |
-| [Day 22](./Day-22/) | [Solution](./Day-22/Part_1.py) | [Solution](./Day-22/Part_2.py) |
-| [Day 23](./Day-23/) | [Solution](./Day-23/Part_1.py) | [Solution](./Day-23/Part_2.py) |
-| [Day 24](./Day-24/) | [Solution](./Day-24/Part_1.py) | [Solution](./Day-24/Part_2.py) |
-| [Day 25](./Day-25/) | [Solution](./Day-25/Part_1.py) | [Solution](./Day-25/Part_2.py) |
+
 
 ## 🛠️ Tech Stack
 
 - **Language:** Python
 - **Tools:** Git & GitHub
-- **Editor:** VS Code
+- **Editor:** VS Code & PyCharm
 
 ## 📂 Repository Structure
 
@@ -67,7 +53,7 @@ Advent_Of_Code_2026/
 
 ## 🎯 Goals
 
-- Solve all 25 daily challenges.
+- Solve all 12 daily challenges.
 - Improve problem-solving and algorithmic thinking.
 - Explore new programming techniques and data structures.
 - Write clean, readable, and efficient code.
@@ -88,4 +74,3 @@ Each day brings a new challenge, with two parts to solve.
 
 **Happy Coding! 🎅🚀**
 
-*25 Days. 50 Stars. One Coding Adventure.*
