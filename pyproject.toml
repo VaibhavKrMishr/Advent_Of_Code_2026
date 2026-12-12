@@ -7,7 +7,12 @@ authors = [
     { name = "VaibhavKrMishr", email = "mishra.vaibhavkumar9533@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "scipy-stubs~=1.18.1",
+    "sympy>=1.14.0",
+]
 
 [project.scripts]
 advert-of-code = "advert_of_code:main"
